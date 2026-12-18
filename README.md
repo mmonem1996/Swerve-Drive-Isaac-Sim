@@ -124,7 +124,7 @@ This fork packages [Shaurya Jain's original controller and node definition](http
 as an Isaac Sim extension. It renames the node, retains per-instance reset handling
 and adapts the steering and drive outputs to the MPO-700. The [upstream Python
 controller](https://github.com/ShauryaJain03/Swerve-Drive-Isaac-Sim/blob/1643a657d130a8be6dff221f20ecbfd2df49b4e3/OgnSwerveDriveController.py)
-carries the following notice under the [Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt).
+carries the following notice under the [Apache License, Version 2.0](LICENSES/Apache-2.0.txt).
 
 > Copyright (c) 2022-2025 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
 
